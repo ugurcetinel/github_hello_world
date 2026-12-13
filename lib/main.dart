@@ -30,7 +30,11 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Hello from Windows'),
+// <<<<<<< HEAD
+      home: const MyHomePage(title: 'Hello from Both Computers!'),
+// =======
+//       home: const MyHomePage(title: 'Hello from Mac!'),
+// >>>>>>> e229e697508dfd1b651b35b80ce5586884342b2a
     );
   }
 }
