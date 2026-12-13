@@ -31,7 +31,7 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
 // <<<<<<< HEAD
-      home: const MyHomePage(title: 'Hello from Both Computers!'),
+      home: const MyHomePage(title: 'Hello from Feature Branch!'),
 // =======
 //       home: const MyHomePage(title: 'Hello from Mac!'),
 // >>>>>>> e229e697508dfd1b651b35b80ce5586884342b2a
